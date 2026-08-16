@@ -76,7 +76,7 @@ contactForm.addEventListener("submit", function (event) {
     alert(
         "Message Sent Successfully!\n\n" +
         "Thank you, " + name + "!\n" +
-        "Sweet Crumbs Bakery will contact you soon."
+        "K_BAKERS Bakery will contact you soon."
     );
 
 
